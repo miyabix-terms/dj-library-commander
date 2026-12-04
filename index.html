@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DJ Library Commander — Read-only diagnostics for your Rekordbox library</title>
+<meta name="description" content="DJ Library Commander is a Windows 11 desktop app that analyzes your exported Rekordbox XML library without ever modifying it. Finds duplicates, broken links and track ID mismatches.">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "Segoe UI", system-ui, -apple-system, sans-serif; background: #101216; color: #e8eaed; line-height: 1.6; }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 48px 20px 64px; }
+  header { text-align: center; margin-bottom: 40px; }
+  header img.icon { width: 96px; height: 96px; border-radius: 20px; }
+  h1 { font-size: 2.2rem; margin: 18px 0 8px; letter-spacing: .02em; }
+  .tagline { font-size: 1.15rem; color: #aeb6c2; }
+  .price { margin-top: 18px; font-size: 1.05rem; }
+  .price .now { color: #7ee2a8; font-weight: 700; font-size: 1.35rem; }
+  .price .reg { color: #8a919c; text-decoration: line-through; margin-left: 8px; }
+  .buy { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin: 26px 0 8px; }
+  .buy a { display: inline-block; padding: 12px 26px; border-radius: 10px; background: #2f7cf6; color: #fff; text-decoration: none; font-weight: 600; }
+  .buy a.alt { background: #23262d; border: 1px solid #3a3f47; color: #e8eaed; }
+  .buy a:hover { filter: brightness(1.15); }
+  section { margin: 42px 0; }
+  h2 { font-size: 1.35rem; margin-bottom: 14px; border-bottom: 1px solid #2a2e35; padding-bottom: 8px; }
+  ul.features { list-style: none; }
+  ul.features li { padding: 8px 0 8px 28px; position: relative; }
+  ul.features li::before { content: "✓"; position: absolute; left: 4px; color: #7ee2a8; font-weight: 700; }
+  .shots img { width: 100%; border-radius: 12px; border: 1px solid #2a2e35; margin-bottom: 18px; }
+  .note { background: #171a1f; border: 1px solid #2a2e35; border-radius: 12px; padding: 18px 20px; }
+  footer { margin-top: 56px; text-align: center; color: #8a919c; font-size: .9rem; }
+  footer a { color: #aeb6c2; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img class="icon" src="app-icon-256.png" alt="DJ Library Commander icon">
+    <h1>DJ Library Commander</h1>
+    <p class="tagline">Read-only diagnostics for your Rekordbox library — duplicates, broken links and ID mismatches.</p>
+    <p class="price">Launch price <span class="now">$14.99</span> <span class="reg">$19</span><br>until December 10, 2026 · One-time purchase · Windows 11</p>
+    <div class="buy">
+      <a href="https://trickapples.gumroad.com/l/dj-library-commander">Buy on Gumroad</a>
+      <a class="alt" href="https://payhip.com/b/03nHC">Buy on Payhip</a>
+      <a class="alt" href="https://miyabix-tool.booth.pm/items/9287016">Buy on BOOTH (¥)</a>
+    </div>
+    <p style="color:#8a919c;font-size:.9rem;">Also on <a href="https://www.producthunt.com/products/dj-library-commander" style="color:#aeb6c2;">Product Hunt</a> and <a href="https://www.indiehackers.com/product/dj-library-commander" style="color:#aeb6c2;">Indie Hackers</a></p>
+  </header>
+
+  <section>
+    <h2>What it does</h2>
+    <p>DJ Library Commander analyzes the XML library you export from Rekordbox 6/7 and reports the problems that are hard to spot by eye — <strong>without ever writing to your library</strong>. Diagnostics only: your collection, playlists and cues are never modified.</p>
+    <ul class="features">
+      <li><strong>Exact and near-duplicate detection</strong> — including the duplicates Rekordbox itself misses, like the same track with different feat. credits or numbering</li>
+      <li><strong>Broken link detection</strong> — tracks whose files have moved or gone missing</li>
+      <li><strong>Track ID mismatch detection</strong> — inconsistencies that can silently break sync and history</li>
+      <li><strong>Read-only by design</strong> — the app only reads the exported XML; your library is never touched</li>
+      <li><strong>Clear diagnostics view</strong> — every issue listed in one place, ready to fix before a gig, not during one</li>
+    </ul>
+  </section>
+
+  <section class="shots">
+    <h2>Screenshots</h2>
+    <img src="ui-diagnostics-en.png" alt="Diagnostics view">
+    <img src="ui-duplicates-en.png" alt="Duplicates view">
+  </section>
+
+  <section>
+    <h2>Demo videos</h2>
+    <p>
+      <a href="https://www.youtube.com/watch?v=w5-nZa7Xvvk" style="color:#7db4ff;">Watch the demo (English)</a> ·
+      <a href="https://www.youtube.com/watch?v=kBJB1Rmsk3A" style="color:#7db4ff;">デモ動画（日本語）</a>
+    </p>
+  </section>
+
+  <section class="note">
+    <h2 style="border:none;padding:0;">Good to know</h2>
+    <p>Windows 11 · One-time purchase, no subscription · 6 months of support included · Sold by <strong>miyabix</strong></p>
+    <p style="margin-top:8px;">Support: <a href="mailto:trickalice@gmail.com" style="color:#7db4ff;">trickalice@gmail.com</a> · <a href="https://miyabix-terms.github.io/terms/dj-1.0.0-2026-12-03.html" style="color:#7db4ff;">Terms of use</a></p>
+  </section>
+
+  <footer>
+    <p>© 2026 miyabix. Rekordbox is a trademark of AlphaTheta Corporation. This product is not affiliated with or endorsed by AlphaTheta Corporation.</p>
+  </footer>
+</div>
+</body>
+</html>
